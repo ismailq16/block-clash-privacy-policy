@@ -1,6 +1,6 @@
 # Privacy Policy — Block Clash
 
-Last updated: December 30, 2026
+Last updated: January 1, 2027
 
 [Türkçe metin aşağıdadır.](#turkce)
 
@@ -26,6 +26,7 @@ Because we only know the year and not the exact birthday, a player on the border
 | Who invited whom (player IDs only) and whether the reward was given | Friend invitation rewards | Our server |
 | Purchase token, order number and product of an in-app purchase | To confirm the purchase with Google Play and prevent double or fake rewards | Our server |
 | IP address | Our server host uses it briefly to limit abusive traffic. We do not write it to our database | Not stored by us |
+| Gameplay statistics: mode played, score, windows opened, ads watched, coins spent, a random installation ID, device model, app version and approximate country. **Only from players aged 13 or over, and not in the EEA, the UK or Switzerland** | To see which parts of the Game work well and where players stop | Google (Google Analytics for Firebase) |
 | Device information, ad interactions, diagnostic information and, where permitted, the advertising ID | To show and measure ads (Google AdMob, Unity LevelPlay and Unity Ads) | Google, Unity |
 
 We do not ask for a real name, email address, phone number, photo, contacts or location, and the Game does not use the camera or microphone. We never see payment card details; payments are handled by Google Play.
@@ -35,6 +36,7 @@ We do not ask for a real name, email address, phone number, photo, contacts or l
 - Players under 13, and players whose age is not known, are treated as children.
 - No ad is requested before the birth year question is answered.
 - For children, ads are requested with the child settings of Google AdMob and Unity LevelPlay and from ad networks that are self-certified for Google Play's Families programme. These ads are not personalised, and the advertising ID is not used.
+- Gameplay statistics are not collected from children.
 - Children cannot type a free-form nickname. They choose from random names made by the Game, such as "Brave Panda 42".
 - The only information about a child kept on our server is listed in section 3: a random player ID, the chosen nickname and avatar, scores, and invitation or purchase records if those features are used.
 - The Game has no chat and no way for players to send messages to each other.
@@ -46,11 +48,13 @@ Parents or guardians can ask us to show, correct or delete their child's informa
 - Players aged 13 to 17 are given Google's teen ad protections; on Unity's side they are treated like children.
 - Adults may see personalised ads, depending on their region and choices.
 - In the European Economic Area, the United Kingdom and Switzerland, players whose birth year shows that they are at least 16 see a consent form. The choice can be changed later in Settings > Ad Preferences.
+- Gameplay statistics do not contain the nickname, the birth year or the advertising ID, and are not used for personalised ads.
 - Nicknames are public. Please do not use your real name. Nicknames containing insults or contact details are blocked.
 
 ## 6. Services we use
 
 - **Google AdMob** (ads): [Google Privacy Policy](https://policies.google.com/privacy), [how Google uses data in ads](https://policies.google.com/technologies/ads)
+- **Google Analytics for Firebase** (gameplay statistics): [Google Privacy Policy](https://policies.google.com/privacy), [how Google uses information from sites and apps](https://policies.google.com/technologies/partner-sites)
 - **Unity LevelPlay and Unity Ads** (ads, used when AdMob has no ad to show): [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
 - **Google Play Billing**, used through Unity In-App Purchasing (purchases): [Google Privacy Policy](https://policies.google.com/privacy), [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
 - **Cloudflare** (hosting of our leaderboard, invitation and purchase confirmation server): [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/)
@@ -81,7 +85,7 @@ Email: montis.interactive@gmail.com
 
 # Gizlilik Politikası — Block Clash
 
-Son güncelleme: 30 Aralık 2026
+Son güncelleme: 1 Ocak 2027
 
 ## 1. Giriş
 
@@ -105,6 +109,7 @@ Tam doğum gününü değil yalnızca yılı bildiğimiz için, iki yaş grubunu
 | Kimin kimi davet ettiği (yalnızca oyuncu kimlikleri) ve ödülün verilip verilmediği | Davet ödülleri | Sunucumuz |
 | Uygulama içi satın almanın belirteci, sipariş numarası ve ürünü | Satın almayı Google Play ile doğrulamak, sahte ve mükerrer ödülü önlemek | Sunucumuz |
 | IP adresi | Barındırma hizmetimiz kötüye kullanımı sınırlamak için kısa süreli kullanır. Veritabanımıza yazmayız | Biz saklamayız |
+| Oyun istatistikleri: oynanan mod, skor, açılan pencereler, izlenen reklamlar, harcanan altın, rastgele bir kurulum kimliği, cihaz modeli, oyun sürümü ve yaklaşık ülke. **Yalnızca 13 yaş ve üstü oyunculardan; Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de toplanmaz** | Oyunun hangi bölümleri beğeniliyor, oyuncular nerede bırakıyor görmek | Google (Google Analytics for Firebase) |
 | Cihaz bilgisi, reklam etkileşimleri, tanılama bilgileri ve izin verilen durumlarda reklam kimliği | Reklam göstermek ve ölçmek (Google AdMob, Unity LevelPlay ve Unity Ads) | Google, Unity |
 
 Gerçek ad, e-posta, telefon numarası, fotoğraf, rehber veya konum istemeyiz. Oyun kamera ve mikrofon kullanmaz. Kart bilgilerini hiçbir zaman görmeyiz; ödemeleri Google Play yürütür.
@@ -114,6 +119,7 @@ Gerçek ad, e-posta, telefon numarası, fotoğraf, rehber veya konum istemeyiz. 
 - 13 yaşından küçükler ve yaşı bilinmeyen oyuncular çocuk sayılır.
 - Doğum yılı sorusu cevaplanmadan hiçbir reklam istenmez.
 - Çocuklara reklamlar Google AdMob ve Unity LevelPlay'in çocuk ayarlarıyla, Google Play Aile programı için onaylı reklam ağlarından istenir. Bu reklamlar kişiselleştirilmez ve reklam kimliği kullanılmaz.
+- Çocuklardan oyun istatistiği toplanmaz.
 - Çocuklar serbest takma ad yazamaz; Oyunun ürettiği "Cesur Panda 42" gibi rastgele adlardan seçer.
 - Bir çocuk hakkında sunucumuzda tutulan bilgiler yalnızca 3. bölümde yazanlardır: rastgele oyuncu kimliği, seçilen takma ad ve avatar, skorlar ve kullanıldıysa davet veya satın alma kayıtları.
 - Oyunda sohbet yoktur; oyuncular birbirine mesaj gönderemez.
@@ -125,11 +131,13 @@ Anne, baba veya veliler, çocuklarına ait bilgileri görmeyi, düzeltmeyi veya 
 - 13-17 yaş arası oyunculara Google'ın gençlere yönelik reklam korumaları uygulanır; Unity tarafında çocuk gibi değerlendirilirler.
 - Yetişkinler, bölgelerine ve tercihlerine göre kişiselleştirilmiş reklam görebilir.
 - Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de doğum yılına göre en az 16 yaşında olan oyunculara izin formu gösterilir. Seçim sonradan Ayarlar > Reklam Tercihleri bölümünden değiştirilebilir.
+- Oyun istatistiklerinde takma ad, doğum yılı ve reklam kimliği bulunmaz; kişiselleştirilmiş reklam için kullanılmaz.
 - Takma adlar herkese açıktır. Lütfen gerçek adını kullanma. Hakaret veya iletişim bilgisi içeren adlar engellenir.
 
 ## 6. Kullandığımız hizmetler
 
 - **Google AdMob** (reklamlar): [Google Gizlilik Politikası](https://policies.google.com/privacy?hl=tr), [Google reklamlarda verileri nasıl kullanır](https://policies.google.com/technologies/ads?hl=tr)
+- **Google Analytics for Firebase** (oyun istatistikleri): [Google Gizlilik Politikası](https://policies.google.com/privacy?hl=tr), [Google, site ve uygulamalardan gelen bilgiyi nasıl kullanır](https://policies.google.com/technologies/partner-sites?hl=tr)
 - **Unity LevelPlay ve Unity Ads** (AdMob'un gösterecek reklamı olmadığında kullanılan reklamlar): [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy)
 - Unity In-App Purchasing aracılığıyla **Google Play Faturalandırma** (satın almalar): [Google Gizlilik Politikası](https://policies.google.com/privacy?hl=tr), [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy)
 - **Cloudflare** (sıralama, davet ve satın alma doğrulama sunucumuzun barındırılması): [Cloudflare Gizlilik Politikası](https://www.cloudflare.com/privacypolicy/)
